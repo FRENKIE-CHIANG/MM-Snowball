@@ -26,8 +26,8 @@ Zhiqiang Wang<sup>4</sup>,
 Yuhang Lu<sup>5</sup>, 
 Peng Wang<sup>5</sup>,<br>
 Bo Han<sup>3</sup>,
-Feng Zheng<sup>2†</sup>,
-Dingkang Yang<sup>1,6†</sup>
+Feng Zheng<sup>2📧</sup>,
+Dingkang Yang<sup>1📧</sup>
 </strong>
 </div>
 
@@ -37,11 +37,10 @@ Dingkang Yang<sup>1,6†</sup>
 <sup>3</sup>TMLR Group, Hong Kong Baptist University,
 <sup>4</sup>HKUST,
 <sup>5</sup>RAMS Lab,
-<sup>6</sup>MM Lab, CUHK
 </div>
 
 <div>
-<sup>*</sup>Equal contribution. <sup>†</sup>Corresponding author.
+<sup>*</sup>Equal contribution
 </div>
 
 <div>
