@@ -33,10 +33,10 @@ Dingkang Yang<sup>1📧</sup>
 
 <div>
 <sup>1</sup>Fudan University,
-<sup>2</sup>Southern University of Science and Technology,
+<sup>2</sup>Southern University of Science and Technology,<br>
 <sup>3</sup>TMLR Group, Hong Kong Baptist University,
 <sup>4</sup>HKUST,
-<sup>5</sup>RAMS Lab,
+<sup>5</sup>RAMS Lab
 </div>
 
 <div>
