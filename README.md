@@ -45,7 +45,7 @@ Dingkang Yang<sup>1,6†</sup>
 </div>
 
 <div>
-📧 jiangyue23@m.fudan.edu.cn
+📧 jiangyyyue@gmail.com
 📧 jiangxsnow@gmail.com
 📧 f.zheng@ieee.org
 </div>
